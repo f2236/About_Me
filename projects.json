@@ -10,7 +10,10 @@
     "url": "https://github.com/f2236/docker-kubernetes-3tier-web-app",
     "demo": null,
     "stars": 1,
-    "fork": false
+    "fork": false,
+    "what": "A three-tier task-management app and a container-orchestration project.",
+    "how": "The React frontend calls an Express API that stores tasks in MySQL. Separate Docker images package each service. Docker Compose coordinates local services, while Kubernetes manifests define deployment, persistent storage, and scaling.",
+    "outcome": "Demonstrates the connection between a web application and its containerized deployment architecture."
   },
   {
     "name": "FIX_MY_HOSTEL",
@@ -23,7 +26,10 @@
     "url": "https://github.com/f2236/FIX_MY_HOSTEL",
     "demo": "https://my-hostel-six.vercel.app",
     "stars": 0,
-    "fork": false
+    "fork": false,
+    "what": "A role-based hostel maintenance hub for students, maintenance staff, and administrators.",
+    "how": "Residents submit repair reports with evidence. Administrators approve access and assign technicians. Maintenance staff update assigned repairs, and residents confirm or reopen the work. Node.js and SQLite support the application, with JWT sessions and scoped access checks.",
+    "outcome": "Combines reporting, assignment, repair discussion, and service insights in one workflow."
   },
   {
     "name": "REFACTORING_OF_LAGACY_SYSTEM",
@@ -36,7 +42,10 @@
     "url": "https://github.com/f2236/REFACTORING_OF_LAGACY_SYSTEM",
     "demo": null,
     "stars": 1,
-    "fork": false
+    "fork": false,
+    "what": "A legacy hospital database refactoring and appointment migration project.",
+    "how": "SQL scripts normalize patient records, introduce constraints and lookup tables, replace derived billing columns with views, and add audit timestamps. Node.js transforms CSV appointments and loads validated records through Prisma into MySQL.",
+    "outcome": "Improves schema consistency, data integrity, and the structure of the migration workflow."
   },
   {
     "name": "About_Me",
@@ -49,14 +58,16 @@
     "url": "https://github.com/f2236/About_Me",
     "demo": null,
     "stars": 1,
-    "fork": false
+    "fork": false,
+    "what": "This responsive personal portfolio and project explorer.",
+    "how": "Static HTML and CSS provide the page structure and animations. JavaScript loads project data, filters the archive, and opens detailed project views. GitHub Actions validates and publishes the static assets to GitHub Pages."
   },
   {
     "name": "portfolio",
     "title": "portfolio",
     "category": "Forks",
     "stack": ["HTML"],
-    "description": "Public repository. Project details are not documented in the repository overview; explore the source on GitHub.",
+    "description": "A forked portfolio repository retained in my GitHub collection. This is a fork, not an original portfolio project.",
     "flow": ["Explore", "Source", "Repository"],
     "visual": "data",
     "url": "https://github.com/f2236/portfolio",
@@ -68,14 +79,24 @@
     "name": "Multi_agent_system",
     "title": "Intelligence that works together.",
     "category": "AI & Data",
-    "stack": ["Python", "Llama", "Multi-agent systems"],
+    "stack": [
+      "Python",
+      "Ollama",
+      "Local LLMs",
+      "Multi-agent orchestration",
+      "Trajectory optimization"
+    ],
     "description": "A UAV simulation framework structured around planner, environment, evaluator, and orchestrator agents, with optimization modules and report export.",
     "flow": ["Plan", "Simulate", "Evaluate"],
     "visual": "agents",
     "url": "https://github.com/f2236/Multi_agent_system",
     "demo": null,
     "stars": 0,
-    "fork": false
+    "fork": false,
+    "what": "A multi-agent UAV trajectory optimization system using local language models.",
+    "how": "Python agents collaborate through planning, environment simulation, evaluation, and orchestration. Local LLMs accessed through Ollama support iterative agent interaction; trajectory optimization produces coordinates for UAV movement.",
+    "outcome": "Brings local-LLM orchestration, simulation, optimization, and report export into one experimental framework.",
+    "period": "2025 - 2026"
   },
   {
     "name": "Mobile-Test-Automation-Appium",
@@ -88,7 +109,10 @@
     "url": "https://github.com/f2236/Mobile-Test-Automation-Appium",
     "demo": null,
     "stars": 0,
-    "fork": false
+    "fork": false,
+    "what": "A Java mobile-test automation framework organized around the Page Object Model.",
+    "how": "Page objects encapsulate screen interactions. TestNG test cases use those page objects, Maven manages the build, and GitHub Actions provides continuous integration.",
+    "outcome": "Separates test intent from UI implementation to support reusable mobile automation."
   },
   {
     "name": "New",
@@ -101,7 +125,9 @@
     "url": "https://github.com/f2236/New",
     "demo": null,
     "stars": 0,
-    "fork": false
+    "fork": false,
+    "what": "A programmable CI/CD demo built around Dagger and containerized services.",
+    "how": "A Python backend and a frontend service each have container definitions. Dagger pipeline code and GitHub Actions workflows coordinate build and delivery steps; the repository includes architecture and testing guidance."
   },
   {
     "name": "devcpadnan",
@@ -114,7 +140,9 @@
     "url": "https://github.com/f2236/devcpadnan",
     "demo": null,
     "stars": 0,
-    "fork": false
+    "fork": false,
+    "what": "A Java calculator web app with an automated build and deployment workflow.",
+    "how": "Maven builds the Java application and runs its tests. A Jenkinsfile describes automation, while PowerShell helpers configure Jenkins and deploy the app to Tomcat."
   },
   {
     "name": "Gen_AI_A4",
@@ -140,7 +168,9 @@
     "url": "https://github.com/f2236/DevOps_Assignment-4",
     "demo": null,
     "stars": 0,
-    "fork": false
+    "fork": false,
+    "what": "A DevOps coursework project covering automated builds, tests, and infrastructure.",
+    "how": "Jenkins automation and Terraform configuration accompany a containerized JavaScript app. Unit and integration tests exercise app behavior; the repository also contains test and coverage artifacts."
   },
   {
     "name": "jenkins-test",
@@ -153,7 +183,9 @@
     "url": "https://github.com/f2236/jenkins-test",
     "demo": null,
     "stars": 0,
-    "fork": false
+    "fork": false,
+    "what": "A small repository used for Jenkins experimentation.",
+    "how": "The available file listing contains a test text file; a complete application or pipeline is not documented."
   },
   {
     "name": "devcp22f3696",
@@ -166,7 +198,9 @@
     "url": "https://github.com/f2236/devcp22f3696",
     "demo": null,
     "stars": 0,
-    "fork": false
+    "fork": false,
+    "what": "A repository containing Docker and Maven configuration.",
+    "how": "The overview contains a Dockerfile and pom.xml. Further application behavior is not documented in the available project overview."
   },
   {
     "name": "f2236",
@@ -179,7 +213,9 @@
     "url": "https://github.com/f2236/f2236",
     "demo": null,
     "stars": 0,
-    "fork": false
+    "fork": false,
+    "what": "The GitHub profile README repository.",
+    "how": "GitHub renders the README on the account profile. It introduces interests, contact links, and tools rather than running as a standalone application."
   },
   {
     "name": "Data_Science-A4",
@@ -192,7 +228,10 @@
     "url": "https://github.com/f2236/Data_Science-A4",
     "demo": null,
     "stars": 0,
-    "fork": false
+    "fork": false,
+    "what": "A Streamlit workspace for Urdu audio deepfake detection and software defect prediction.",
+    "how": "Audio processing extracts features such as MFCCs and spectrograms. Text-based defect prediction uses TF-IDF vectors. Models and visual comparison artifacts support exploring predictions through a shared dashboard.",
+    "outcome": "Makes two distinct machine-learning workflows accessible from a modular interface."
   },
   {
     "name": "Web_A3",
@@ -205,7 +244,9 @@
     "url": "https://github.com/f2236/Web_A3",
     "demo": null,
     "stars": 0,
-    "fork": false
+    "fork": false,
+    "what": "A course registration system with student and administrator modules.",
+    "how": "Node.js controllers handle authentication, administrator actions, and student actions. Express routes and authentication middleware connect requests to MongoDB-backed course, student, and seat models."
   },
   {
     "name": "data_science-catergorization-project",
@@ -218,7 +259,9 @@
     "url": "https://github.com/f2236/data_science-catergorization-project",
     "demo": null,
     "stars": 0,
-    "fork": false
+    "fork": false,
+    "what": "A focused Python categorization automation project.",
+    "how": "The public repository contains a categorization automation script. Inputs, model choices, and evaluation details are not documented in its overview, so further implementation details should be checked in the source."
   },
   {
     "name": "WEB_COURSE-COMPLETE-FROM-ZERO",
@@ -231,7 +274,9 @@
     "url": "https://github.com/f2236/WEB_COURSE-COMPLETE-FROM-ZERO",
     "demo": null,
     "stars": 0,
-    "fork": false
+    "fork": false,
+    "what": "A collection of frontend exercises, including an Amazon-style homepage.",
+    "how": "HTML defines page structure, CSS handles presentation, and JavaScript exercises add browser interactions. The work focuses on frontend fundamentals rather than a verified commerce backend."
   },
   {
     "name": "SQE-FINAL-PROJECT",
@@ -349,5 +394,111 @@
     "demo": null,
     "stars": 0,
     "fork": false
+  },
+  {
+    "name": "ClientHunterAI",
+    "title": "ClientHunterAI: Automated Lead Generation & CRM",
+    "category": "AI & Data",
+    "stack": ["Python", "Google Sheets API", "CRM integration", "Web scraping"],
+    "description": "Automates prospecting by finding leads, populating Google Sheets, and feeding a CRM workflow.",
+    "flow": ["Discover leads", "Populate Sheets", "CRM handoff"],
+    "visual": "data",
+    "url": null,
+    "demo": null,
+    "stars": 0,
+    "fork": false,
+    "source": "CV",
+    "period": "2025 - 2026",
+    "what": "A prospecting workflow for collecting leads and passing structured records into a CRM.",
+    "how": "Python scripts search for leads and extract relevant details. The Google Sheets API stores the resulting records, which feed the CRM workflow.",
+    "outcome": "Automates the prospecting pipeline from lead discovery to CRM handoff."
+  },
+  {
+    "name": "VisionGuard",
+    "title": "VisionGuard: AI-Powered Construction Safety",
+    "category": "AI & Data",
+    "stack": [
+      "YOLOv8",
+      "OpenCV",
+      "FastAPI",
+      "React.js",
+      "React Native",
+      "JWT",
+      "RBAC"
+    ],
+    "description": "A construction safety system for detecting PPE and restricted-zone intrusions using a fine-tuned computer vision model.",
+    "flow": ["Video input", "YOLOv8 inference", "Safety dashboard"],
+    "visual": "signal",
+    "url": null,
+    "demo": null,
+    "stars": 0,
+    "fork": false,
+    "source": "CV",
+    "period": "2025 - 2026",
+    "what": "A safety monitoring system that identifies protective equipment and restricted-zone intrusions.",
+    "how": "A fine-tuned YOLOv8 model processes visual input. FastAPI serves model inference to React.js and React Native dashboards, with JWT authentication and role-based access control.",
+    "outcome": "The CV reports over 90% accuracy. The evaluation dataset and metric definition are not published here."
+  },
+  {
+    "name": "Intelligent-Book-Assistant",
+    "title": "Intelligent Book Assistant: RAG Conversational AI",
+    "category": "AI & Data",
+    "stack": ["Python", "FAISS", "LangChain", "FastAPI", "React", "RAGAS"],
+    "description": "A retrieval-augmented assistant for multi-turn questions and answers over book and PDF content.",
+    "flow": ["PDF & chunks", "FAISS retrieval", "Grounded Q&A"],
+    "visual": "agents",
+    "url": null,
+    "demo": null,
+    "stars": 0,
+    "fork": false,
+    "source": "CV",
+    "period": "2024",
+    "what": "A conversational interface for asking questions about document content.",
+    "how": "PDF scraping and semantic chunking prepare content for retrieval. FAISS embeddings locate relevant material, LangChain orchestrates multi-turn Q&A, and FastAPI and React provide the application interface.",
+    "outcome": "The pipeline was validated using RAGAS, as described in the CV; evaluation scores are not listed."
+  },
+  {
+    "name": "Generative-Vision-Models",
+    "title": "Generative Vision Models: DCGAN, WGAN-GP & Pix2Pix",
+    "category": "AI & Data",
+    "stack": [
+      "Python",
+      "PyTorch",
+      "DCGAN",
+      "WGAN-GP",
+      "Pix2Pix",
+      "SSIM",
+      "LPIPS"
+    ],
+    "description": "Comparative generative-model training and image-to-image translation experiments.",
+    "flow": ["Training images", "GAN training", "Image evaluation"],
+    "visual": "signal",
+    "url": null,
+    "demo": null,
+    "stars": 0,
+    "fork": false,
+    "source": "CV",
+    "period": "2024",
+    "what": "An experimental comparison of image generation models and conditional image translation.",
+    "how": "DCGAN and WGAN-GP were trained and compared on more than 60,000 images. A Pix2Pix conditional GAN handles image-to-image translation, with SSIM and LPIPS used for benchmarking.",
+    "outcome": "The CV reports reduced mode collapse and a 40% FID improvement; the comparison baseline is not specified in the CV."
+  },
+  {
+    "name": "Freelance-Finder",
+    "title": "Freelance Finder: End-to-End Marketplace",
+    "category": "Full stack",
+    "stack": ["PostgreSQL", "Selenium", "GitHub Actions", "SonarQube"],
+    "description": "A freelance marketplace with listings, bidding, chat, and reviews, supported by automated testing and delivery workflows.",
+    "flow": ["Listings & bids", "Chat & reviews", "Search & delivery"],
+    "visual": "hostel",
+    "url": null,
+    "demo": null,
+    "stars": 0,
+    "fork": false,
+    "source": "CV",
+    "period": "2023 - 2024",
+    "what": "A marketplace connecting freelance service discovery with bidding, communication, and reviews.",
+    "how": "Application workflows cover listings, bids, chat, and reviews. PostgreSQL full-text search supports discovery; Selenium tests, GitHub Actions pipelines, and SonarQube quality gates support delivery.",
+    "outcome": "The CV lists 30+ Selenium tests and approximately 60% lower search response time; benchmark conditions are not supplied."
   }
 ]

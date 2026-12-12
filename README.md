@@ -1,4 +1,4 @@
-﻿# Adnan Hussain — Portfolio
+# Adnan Hussain — Portfolio
 
 A responsive, animated portfolio built with HTML, CSS, and JavaScript. Features six visual project studies, architecture dialogs, keyboard-accessible discipline tabs, and a searchable archive of all 27 public GitHub repositories (including labeled forks).
 
@@ -19,3 +19,7 @@ Run `node --check app.js` and `node scripts/validate.mjs`.
 `.github/workflows/pages.yml` validates and publishes only the public website assets to GitHub Pages on pushes to `main`, or by manual workflow dispatch. The configure-pages step requests Pages enablement if needed; repository permissions and account settings must allow it. The deployment URL is https://f2236.github.io/About_Me/.
 
 Motion respects the operating system's reduced-motion preference. The site works without external JavaScript libraries; Google Fonts has local system font fallbacks. Contact uses real email/phone links rather than a simulated form submission.
+
+## CV expansion and readability update
+
+The portfolio includes all 27 public repositories plus five additional CV projects, with detailed project explanations, technology stacks, career history, education, achievements, and CV-based biographical details. CV-only projects have no invented repository links. Private client repositories remain confidential. The contact number follows the supplied CV. Reported CV metrics are labeled with their source and evaluation limits. HTML uses character entities and JavaScript uses Unicode escapes to prevent Windows encoding corruption. Validation checks for encoding regressions.

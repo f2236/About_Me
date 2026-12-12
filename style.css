@@ -1155,3 +1155,606 @@ dialog .button {
     padding: 28px;
   }
 }
+/* Readable typography across every viewport. */
+body {
+  font-size: 18px;
+}
+.nav nav,
+.nav-contact {
+  font-size: 15px;
+}
+.nav nav {
+  gap: 25px;
+}
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 1.4px;
+}
+.intro {
+  font-size: 20px;
+}
+.hero-description {
+  font-size: 18px;
+}
+.button,
+.text-link {
+  font-size: 15px;
+}
+.hero-bottom {
+  font-size: 11px;
+}
+.scene-top,
+.scene-bottom {
+  font-size: 10px;
+}
+.system-layer small {
+  font-size: 10px;
+}
+.system-layer strong {
+  font-size: 15px;
+}
+.section-heading > p {
+  font-size: 16px;
+}
+.project-art {
+  height: 290px;
+}
+.art-label {
+  font-size: 11px;
+  max-width: 90%;
+  line-height: 1.5;
+}
+.art-number {
+  font-size: 11px;
+}
+.flow-node {
+  font-size: 12px;
+  min-height: 100px;
+  width: 115px;
+}
+.project-meta {
+  font-size: 11px;
+  line-height: 1.8;
+  gap: 15px;
+}
+.project-card h3 {
+  font-size: 27px;
+}
+.project-card p {
+  font-size: 16px;
+  line-height: 1.85;
+}
+.tags span {
+  font-size: 13px;
+  padding: 5px 10px;
+}
+.stack-label {
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: var(--muted);
+  margin: 20px 0 10px;
+}
+.project-actions {
+  flex-wrap: wrap;
+  gap: 16px 22px;
+}
+.project-actions button,
+.project-actions a {
+  font-size: 14px;
+}
+.private-note {
+  font-size: 13px;
+  color: var(--muted);
+}
+.discipline-tabs button {
+  font-size: 12px;
+}
+.discipline-tabs strong {
+  font-size: 19px;
+}
+.discipline-panel p {
+  font-size: 16px;
+}
+.discipline-panel a {
+  font-size: 14px;
+}
+.filters button {
+  font-size: 13px;
+  padding: 9px 11px;
+}
+.search input {
+  font-size: 15px;
+  width: 180px;
+}
+.archive-toolbar {
+  flex-wrap: wrap;
+}
+.result-count {
+  font-size: 12px;
+}
+.repo-index {
+  font-size: 11px;
+}
+.repo-name {
+  font-size: 17px;
+}
+.repo-category {
+  font-size: 13px;
+}
+.repo-row summary {
+  grid-template-columns: 30px 1fr 165px 25px;
+}
+.repo-details {
+  max-width: none;
+  padding: 5px 0 30px 46px;
+}
+.repo-details p,
+.repo-details a {
+  font-size: 16px;
+}
+.project-explanation {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 30px;
+}
+.project-explanation h4 {
+  color: var(--lime);
+  font-size: 15px;
+  margin: 0 0 8px;
+}
+.project-explanation p {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.85;
+  margin-bottom: 0;
+}
+.project-explanation .source-note {
+  grid-column: 1/-1;
+  font-size: 12px;
+}
+.cv-badge {
+  display: inline-block;
+  color: var(--lime);
+  border: 1px solid var(--line);
+  padding: 2px 6px;
+  font: 10px monospace;
+  margin-left: 12px;
+}
+.source-note {
+  font-size: 12px;
+}
+.about-copy > p:not(.eyebrow) {
+  font-size: 17px;
+}
+.about-facts small {
+  font-size: 11px;
+}
+.about-facts strong {
+  font-size: 14px;
+}
+.client-card > p:not(.dialog-kicker) {
+  font-size: 17px;
+}
+.confidential-tag {
+  font-size: 11px;
+}
+.dialog-kicker {
+  font-size: 12px;
+}
+.dialog-title {
+  font-size: 36px;
+}
+.dialog-description {
+  font-size: 18px;
+}
+.dialog-close {
+  font-size: 27px;
+  min-width: 44px;
+  min-height: 44px;
+}
+dialog {
+  width: min(900px, 94vw);
+  padding: 45px;
+}
+.contact-links,
+.contact-links button {
+  font-size: 15px;
+}
+.contact-section #copy-status {
+  font-size: 14px;
+}
+footer > span,
+footer > a:last-child {
+  font-size: 12px;
+}
+.journey-section {
+  border-top: 1px solid var(--line);
+}
+.career-timeline {
+  position: relative;
+}
+.career-item {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 55px;
+  padding: 36px 0;
+  border-bottom: 1px solid var(--line);
+}
+.career-date {
+  font: 13px/1.8 monospace;
+  color: var(--lime);
+  padding-top: 5px;
+}
+.career-date span {
+  display: block;
+  color: var(--muted);
+  font:
+    14px/1.8 "DM Sans",
+    sans-serif;
+  margin-top: 8px;
+}
+.career-type {
+  font: 11px monospace;
+  letter-spacing: 1px;
+  color: var(--lime);
+}
+.career-item h3 {
+  font-size: 28px;
+  font-weight: 500;
+  margin: 8px 0 2px;
+}
+.career-item h4 {
+  font-size: 17px;
+  font-weight: 500;
+  color: #d5ddce;
+  margin: 0 0 15px;
+}
+.career-item p {
+  font-size: 17px;
+  color: var(--muted);
+  max-width: 750px;
+  line-height: 1.85;
+}
+.education-section {
+  background: #171c16;
+  border-block: 1px solid var(--line);
+}
+.education-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 25px;
+}
+.degree-card,
+.school-cards article,
+.achievement-grid article {
+  padding: 32px;
+  border: 1px solid var(--line);
+  background: #101510;
+}
+.degree-card h3 {
+  font-size: 31px;
+  margin: 22px 0 10px;
+  line-height: 1.3;
+}
+.degree-card p {
+  font-size: 17px;
+  color: var(--muted);
+}
+.grade strong {
+  font-size: 64px;
+  font-weight: 500;
+  color: var(--lime);
+  line-height: 1.4;
+}
+.grade strong span {
+  font-size: 25px;
+  color: var(--muted);
+  margin-left: 12px;
+}
+.grade small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+.school-cards {
+  display: grid;
+  gap: 25px;
+}
+.school-cards h3 {
+  font-size: 23px;
+  font-weight: 500;
+  margin: 12px 0;
+}
+.school-cards strong {
+  font-size: 28px;
+  color: var(--lime);
+}
+.school-cards strong span {
+  font-size: 16px;
+  color: var(--muted);
+  font-weight: 400;
+}
+.achievement-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-top: 25px;
+}
+.achievement-grid article > span {
+  font: 11px monospace;
+  color: var(--lime);
+}
+.achievement-grid h3 {
+  font-size: 23px;
+  font-weight: 500;
+  margin: 14px 0;
+}
+.achievement-grid p {
+  font-size: 16px;
+  color: var(--muted);
+  margin: 0;
+}
+.skills-inventory {
+  margin-top: 50px;
+}
+.skills-inventory > h3 {
+  font-size: 30px;
+  font-weight: 500;
+}
+.skills-inventory > div {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 30px;
+  border-top: 1px solid var(--line);
+  padding: 20px 0;
+}
+.skills-inventory h4 {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0;
+}
+.skills-inventory p {
+  font-size: 17px;
+  color: var(--muted);
+  margin: 0;
+}
+.portrait-caption {
+  font-size: 10px;
+}
+@media (max-width: 1000px) {
+  .career-item {
+    grid-template-columns: 180px 1fr;
+    gap: 30px;
+  }
+  .flow-node {
+    width: 95px;
+    font-size: 11px;
+  }
+  .system-layer strong {
+    font-size: 13px;
+  }
+  .project-art {
+    height: 275px;
+  }
+  .project-meta {
+    font-size: 10px;
+  }
+}
+@media (max-width: 700px) {
+  .nav {
+    padding-inline: 5%;
+  }
+  .nav nav {
+    gap: 12px;
+    font-size: 12px;
+  }
+  .nav-contact {
+    font-size: 12px;
+  }
+  .eyebrow {
+    font-size: 10px;
+  }
+  .hero-description {
+    font-size: 17px;
+  }
+  .hero-bottom {
+    font-size: 8px;
+  }
+  .button,
+  .text-link {
+    font-size: 14px;
+  }
+  .system-layer strong {
+    font-size: 13px;
+  }
+  .system-layer small {
+    font-size: 9px;
+  }
+  .scene-top,
+  .scene-bottom {
+    font-size: 9px;
+  }
+  .section-heading > p {
+    font-size: 16px;
+  }
+  .project-card h3 {
+    font-size: 25px;
+  }
+  .project-card p {
+    font-size: 16px;
+  }
+  .project-art {
+    height: 260px;
+  }
+  .art-label {
+    font-size: 9px;
+  }
+  .flow-node {
+    font-size: 11px;
+    width: 90px;
+    min-height: 95px;
+  }
+  .tags span {
+    font-size: 12px;
+  }
+  .project-actions button,
+  .project-actions a {
+    font-size: 14px;
+  }
+  .filters button {
+    font-size: 12px;
+  }
+  .repo-row summary {
+    grid-template-columns: 20px 1fr 22px;
+  }
+  .repo-name {
+    font-size: 16px;
+  }
+  .repo-details {
+    padding-left: 0;
+  }
+  .project-explanation {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .repo-details p {
+    font-size: 16px;
+  }
+  .career-item {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 30px 0;
+  }
+  .career-date {
+    font-size: 12px;
+  }
+  .career-date span {
+    margin: 2px 0 0;
+  }
+  .career-item h3 {
+    font-size: 25px;
+  }
+  .career-item p {
+    font-size: 16px;
+  }
+  .education-grid,
+  .achievement-grid {
+    grid-template-columns: 1fr;
+  }
+  .degree-card,
+  .school-cards article,
+  .achievement-grid article {
+    padding: 25px;
+  }
+  .degree-card h3 {
+    font-size: 28px;
+  }
+  .skills-inventory > div {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .about-copy > p:not(.eyebrow) {
+    font-size: 17px;
+  }
+  .about-facts {
+    grid-template-columns: 1fr;
+  }
+  .contact-links,
+  .contact-links button {
+    font-size: 14px;
+  }
+  .client-card > p:not(.dialog-kicker) {
+    font-size: 16px;
+  }
+  .confidential-tag {
+    font-size: 10px;
+  }
+  .dialog-title {
+    font-size: 29px;
+  }
+  dialog {
+    padding: 50px 24px 30px;
+  }
+  footer > span {
+    font-size: 11px;
+  }
+  footer > a:last-child {
+    font-size: 9px;
+  }
+}
+.hero-grid > * {
+  min-width: 0;
+}
+.hero-actions {
+  flex-wrap: wrap;
+  gap: 18px 26px;
+}
+.flow-visual {
+  min-width: 0;
+  max-width: 100%;
+}
+.flow-node {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.project-card h3 {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 700px) {
+  .flow-visual {
+    gap: 6px;
+    padding-inline: 12px;
+  }
+  .flow-node {
+    flex: 1;
+    width: auto;
+    padding: 7px 4px;
+  }
+  .flow-arrow {
+    font-size: 13px;
+  }
+  .visual-agents .flow-node {
+    height: 88px;
+  }
+  .hero-actions {
+    gap: 18px;
+  }
+  .hero-actions .button {
+    gap: 22px;
+  }
+  .project-meta {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 360px) {
+  .nav nav {
+    gap: 9px;
+    font-size: 11px;
+  }
+  .nav-contact {
+    font-size: 11px;
+  }
+  .brand {
+    font-size: 26px;
+  }
+  .flow-node {
+    font-size: 10px;
+  }
+  .system-layer {
+    gap: 8px;
+    padding: 12px;
+  }
+  .system-layer b {
+    font-size: 22px;
+    width: 30px;
+  }
+  .system-layer strong {
+    font-size: 11px;
+  }
+  .system-layer small {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+}
+.ticker>div{white-space:nowrap}
